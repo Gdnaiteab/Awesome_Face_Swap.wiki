@@ -8,6 +8,6 @@
 
 Welcome to the work log of [Every_Face](https://github.com/Gdnaiteab/Every_Face). Here, you can find detailed information about the project's progress, including completed work, ongoing work, and experimental work.
 
-- [Completed Work](Completed-Work)
-- [Ongoing Work](Ongoing-Work)
-- [Experimental Work](Experimental-Work)
+- [Completed Work](已完成工作)
+- [Ongoing Work](持续性工作)
+- [Experimental Work](实验性工作)
