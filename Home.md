@@ -5,9 +5,11 @@
 - [已完成工作](已完成工作)
 - [持续性工作](持续性工作)
 - [实验性工作](实验性工作)
+- [作业](作业)
 
 Welcome to the work log of [Awesome_Face_Swap](https://github.com/Gdnaiteab/Awesome_Face_Swap). Here, you can find detailed information about the project's progress, including completed work, ongoing work, and experimental work.
 
 - [Completed Work](已完成工作)
 - [Ongoing Work](持续性工作)
 - [Experimental Work](实验性工作)
+- [Homework](作业)
